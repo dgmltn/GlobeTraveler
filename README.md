@@ -46,3 +46,7 @@ Bundled from US Census 2010 cartographic boundaries (public domain). Regenerate 
 
 See [ARCHITECTURE.md](ARCHITECTURE.md). Design spec and implementation plan live in
 `docs/superpowers/`.
+
+## License
+
+GlobeTraveler is open source under the [Apache License 2.0](LICENSE).
