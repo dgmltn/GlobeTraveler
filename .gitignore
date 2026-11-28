@@ -8,3 +8,5 @@ xcuserdata/
 DerivedData/
 Pods/
 .DS_Store
+*.jks
+*.keystore
